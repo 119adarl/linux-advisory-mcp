@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import sqlite3
+import urllib.error
 import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
@@ -95,8 +96,12 @@ class Store:
         _check_release(release)
         url = url or FEED_URL.format(release=release)
         request = urllib.request.Request(url, headers={"User-Agent": "linux-advisory-mcp"})
-        with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310 - fixed https URL
-            entries = json.load(response)
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310 - fixed https URL
+                entries = json.load(response)
+        except (OSError, ValueError) as exc:  # no network, DNS failure, timeout, HTTP error, truncated JSON
+            reason = getattr(exc, "reason", None) or exc
+            raise StoreError(f"could not download {url}: {reason}") from exc
         return self.load(release, entries, url)
 
     # ---- queries ---------------------------------------------------------------------------

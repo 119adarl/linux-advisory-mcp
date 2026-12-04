@@ -6,7 +6,7 @@ import argparse
 import json
 import sys
 
-from .store import RELEASES, Store, default_db_path
+from .store import RELEASES, Store, StoreError, default_db_path
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -21,10 +21,17 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "sync":
         store = Store(default_db_path())
         for release in args.release or ["9"]:
-            print(f"AlmaLinux {release}: indexed {store.sync(release)} advisories", file=sys.stderr)
+            try:
+                print(f"AlmaLinux {release}: indexed {store.sync(release)} advisories", file=sys.stderr)
+            except StoreError as exc:
+                print(f"AlmaLinux {release}: {exc}", file=sys.stderr)
+                return 1
         return 0
     if args.cmd == "status":
-        print(json.dumps(Store(default_db_path()).status(), indent=2))
+        status = Store(default_db_path()).status()
+        print(json.dumps(status, indent=2))
+        if not status:
+            print("Nothing is indexed yet. Run `linux-advisory-mcp sync --release 9` first.", file=sys.stderr)
         return 0
     if args.cmd == "serve":
         from .server import build_server

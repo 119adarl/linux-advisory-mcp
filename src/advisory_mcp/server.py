@@ -1,4 +1,4 @@
-"""The MCP server: five read-only tools over the local advisory index."""
+"""The MCP server: six read-only tools over the local advisory index."""
 
 from __future__ import annotations
 
