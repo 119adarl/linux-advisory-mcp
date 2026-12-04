@@ -1,0 +1,405 @@
+[
+ {
+  "updateinfo_id": "ALSA-2024:4312",
+  "issued_date": {
+   "$date": 1719964800000
+  },
+  "updated_date": {
+   "$date": 1720074768000
+  },
+  "title": "Important: openssh security update",
+  "type": "security",
+  "severity": "Important",
+  "description": "OpenSSH is an SSH protocol implementation supported by a number of Linux, UNIX, and similar operating systems. It includes the core files necessary for both the OpenSSH client and server.\n\nSecurity Fix(es):\n\n* openssh: Possible remote code execution due to a race condition in signal handling (CVE-20",
+  "pkglist": {
+   "packages": [
+    {
+     "name": "openssh-server",
+     "epoch": "0",
+     "version": "8.7p1",
+     "release": "38.el9_4.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssh",
+     "epoch": "0",
+     "version": "8.7p1",
+     "release": "38.el9_4.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssh-clients",
+     "epoch": "0",
+     "version": "8.7p1",
+     "release": "38.el9_4.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssh-keycat",
+     "epoch": "0",
+     "version": "8.7p1",
+     "release": "38.el9_4.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "pam_ssh_agent_auth",
+     "epoch": "0",
+     "version": "0.10.4",
+     "release": "5.38.el9_4.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssh-askpass",
+     "epoch": "0",
+     "version": "8.7p1",
+     "release": "38.el9_4.1",
+     "arch": "x86_64"
+    }
+   ]
+  },
+  "references": [
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2024-6387",
+    "type": "cve",
+    "id": "CVE-2024-6387",
+    "title": "CVE-2024-6387"
+   }
+  ]
+ },
+ {
+  "updateinfo_id": "ALBA-2025:20841",
+  "issued_date": {
+   "$date": 1762819200000
+  },
+  "updated_date": {
+   "$date": 1763543568000
+  },
+  "title": "Moderate: open-vm-tools bug fix and enhancement update",
+  "type": "bugfix",
+  "severity": "Moderate",
+  "description": "For detailed information on changes in this release, see the AlmaLinuxRelease Notes linked from the References section.\n",
+  "pkglist": {
+   "packages": [
+    {
+     "name": "open-vm-tools",
+     "epoch": "0",
+     "version": "13.0.0",
+     "release": "1.el9_7.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "open-vm-tools-test",
+     "epoch": "0",
+     "version": "13.0.0",
+     "release": "1.el9_7.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "open-vm-tools-desktop",
+     "epoch": "0",
+     "version": "13.0.0",
+     "release": "1.el9_7.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "open-vm-tools-salt-minion",
+     "epoch": "0",
+     "version": "13.0.0",
+     "release": "1.el9_7.1",
+     "arch": "x86_64"
+    },
+    {
+     "name": "open-vm-tools-sdmp",
+     "epoch": "0",
+     "version": "13.0.0",
+     "release": "1.el9_7.1",
+     "arch": "x86_64"
+    }
+   ]
+  },
+  "references": [
+   {
+    "href": "https://www.redhat.com/security/data/cve/CVE-2025-22247.html",
+    "type": "cve",
+    "id": "CVE-2025-22247",
+    "title": "CVE-2025-22247"
+   }
+  ]
+ },
+ {
+  "updateinfo_id": "ALSA-2023:2417",
+  "issued_date": {
+   "$date": 1683590400000
+  },
+  "updated_date": {
+   "$date": 1683865442000
+  },
+  "title": "Moderate: php:8.1 security update",
+  "type": "security",
+  "severity": "Moderate",
+  "description": "PHP is an HTML-embedded scripting language commonly used with the Apache HTTP Server.\n\nThe following packages have been upgraded to a later upstream version: php (8.1.14).\n\nSecurity Fix(es):\n\n* XKCP: buffer overflow in the SHA-3 reference implementation (CVE-2022-37454)\n* php: standard insecure cook",
+  "pkglist": {
+   "module": {
+    "stream": "8.1",
+    "name": "php",
+    "version": 9020020230413133537,
+    "arch": "aarch64",
+    "context": "8cf767d6"
+   },
+   "packages": [
+    {
+     "name": "apcu-panel",
+     "epoch": "0",
+     "version": "5.1.21",
+     "release": "1.module_el9.1.0+15+94ba28e4",
+     "arch": "noarch"
+    },
+    {
+     "name": "php-process",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-opcache",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-xml",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-pecl-zip",
+     "epoch": "0",
+     "version": "1.20.1",
+     "release": "1.module_el9.1.0+15+94ba28e4",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-fpm",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-dba",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-ffi",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-pecl-rrd",
+     "epoch": "0",
+     "version": "2.0.3",
+     "release": "4.module_el9.1.0+15+94ba28e4",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-mysqlnd",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-mbstring",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    },
+    {
+     "name": "php-enchant",
+     "epoch": "0",
+     "version": "8.1.14",
+     "release": "1.module_el9.2.0+24+ca6bd7c2",
+     "arch": "x86_64"
+    }
+   ]
+  },
+  "references": [
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-31628",
+    "type": "cve",
+    "id": "CVE-2022-31628",
+    "title": "CVE-2022-31628"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-31629",
+    "type": "cve",
+    "id": "CVE-2022-31629",
+    "title": "CVE-2022-31629"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-31630",
+    "type": "cve",
+    "id": "CVE-2022-31630",
+    "title": "CVE-2022-31630"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-31631",
+    "type": "cve",
+    "id": "CVE-2022-31631",
+    "title": "CVE-2022-31631"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-37454",
+    "type": "cve",
+    "id": "CVE-2022-37454",
+    "title": "CVE-2022-37454"
+   }
+  ]
+ },
+ {
+  "updateinfo_id": "ALSA-2022:6224",
+  "issued_date": {
+   "$date": 1661817600000
+  },
+  "updated_date": {
+   "$date": 1694785308000
+  },
+  "title": "Moderate: openssl security and bug fix update",
+  "type": "security",
+  "severity": "Moderate",
+  "description": "OpenSSL is a toolkit that implements the Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols, as well as a full-strength general-purpose cryptography library.\nSecurity Fix(es):\n* openssl: c_rehash script allows command injection (CVE-2022-1292)\n* openssl: Signer certificate verif",
+  "pkglist": {
+   "packages": [
+    {
+     "name": "openssl-libs",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "41.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl-perl",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "41.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl-devel",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "41.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "41.el9_0",
+     "arch": "x86_64"
+    }
+   ]
+  },
+  "references": [
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-1292",
+    "type": "cve",
+    "id": "CVE-2022-1292",
+    "title": "CVE-2022-1292"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-1343",
+    "type": "cve",
+    "id": "CVE-2022-1343",
+    "title": "CVE-2022-1343"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-1473",
+    "type": "cve",
+    "id": "CVE-2022-1473",
+    "title": "CVE-2022-1473"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-2068",
+    "type": "cve",
+    "id": "CVE-2022-2068",
+    "title": "CVE-2022-2068"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-2097",
+    "type": "cve",
+    "id": "CVE-2022-2097",
+    "title": "CVE-2022-2097"
+   }
+  ]
+ },
+ {
+  "updateinfo_id": "ALSA-2022:7288",
+  "issued_date": {
+   "$date": 1667260800000
+  },
+  "updated_date": {
+   "$date": 1678725352000
+  },
+  "title": "Important: openssl security update",
+  "type": "security",
+  "severity": "Important",
+  "description": "OpenSSL is a toolkit that implements the Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols, as well as a full strength general purpose cryptography library.\n\nSecurity Fix(es):\n\n* OpenSSL: X.509 Email Address Buffer Overflow (CVE-2022-3602)\n* OpenSSL: X.509 Email Address Variabl",
+  "pkglist": {
+   "packages": [
+    {
+     "name": "openssl",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "43.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl-libs",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "43.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl-devel",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "43.el9_0",
+     "arch": "x86_64"
+    },
+    {
+     "name": "openssl-perl",
+     "epoch": "1",
+     "version": "3.0.1",
+     "release": "43.el9_0",
+     "arch": "x86_64"
+    }
+   ]
+  },
+  "references": [
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-3602",
+    "type": "cve",
+    "id": "CVE-2022-3602",
+    "title": "CVE-2022-3602"
+   },
+   {
+    "href": "https://access.redhat.com/security/cve/CVE-2022-3786",
+    "type": "cve",
+    "id": "CVE-2022-3786",
+    "title": "CVE-2022-3786"
+   }
+  ]
+ }
+]
